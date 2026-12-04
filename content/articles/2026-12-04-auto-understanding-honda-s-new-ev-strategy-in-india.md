@@ -4,7 +4,7 @@ date: "2026-12-04T11:30:34.840Z"
 summary: "ஹோண்டா இந்தியாவில் தனது மின்சார வாகனங்களின் எண்ணிக்கையை அதிகரித்து, புதிய எஸ்பியூ மாடல்களை அறிமுகப்படுத்துகிறது."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-04-auto-understanding-honda-s-new-ev-strategy-in-india.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify Honda's latest EV model pricing and specifications from official press releases."
