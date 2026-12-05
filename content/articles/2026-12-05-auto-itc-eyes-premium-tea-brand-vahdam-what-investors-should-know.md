@@ -4,7 +4,7 @@ date: "2026-12-05T11:31:03.779Z"
 summary: "பிரபல பிரீமியம் தேயிலை பிராண்டான வாஹ்தம் இந்தியாவை சுமார் ₹1,200 கோடிக்கு கையகப்படுத்த ஐடிசி நிறுவனம் பேச்சுவார்த்தை நடத்தி வருகிறது. இதன் மூலம் நுகர்வோர் சந்தை நகர்வுகளை முதலீட்டாளர்கள் எவ்வாறு புரிந்து கொள்ளலாம் என்பதைப் பார்ப்போம்."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-05-auto-itc-eyes-premium-tea-brand-vahdam-what-investors-should-know.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify whether financial media reported ITC's potential acquisition talks with Vahdam India at an estimated value of ₹1,200 crore."
