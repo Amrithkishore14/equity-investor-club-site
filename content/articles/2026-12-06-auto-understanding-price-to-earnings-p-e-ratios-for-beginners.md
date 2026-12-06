@@ -4,7 +4,7 @@ date: "2026-12-06T11:30:20.113Z"
 summary: "விலை-வருவாய் (P/E) விகிதம் என்றால் என்ன, கடந்த கால சராசரியை எவ்வாறு பயன்படுத்துவது மற்றும் பங்குகளின் மதிப்பை எவ்வாறு மதிப்பிடுவது என்பது பற்றிய எளிய வழிகாட்டி."
 category: "Basics"
 cover: "/public/uploads/auto/2026-12-06-auto-understanding-price-to-earnings-p-e-ratios-for-beginners.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: ""
