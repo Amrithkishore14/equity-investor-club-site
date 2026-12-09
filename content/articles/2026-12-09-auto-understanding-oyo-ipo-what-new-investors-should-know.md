@@ -4,7 +4,7 @@ date: "2026-12-09T11:30:14.669Z"
 summary: "Oyo நிறுவனம் தனது ஆரம்பப் பொதுப் பங்களிப்பு (IPO) வெளியீட்டிற்கான தயாரிப்புகளில் ஈடுபட்டுள்ளது. நஷ்டத்தில் இயங்கும் நிறுவனங்களின் பங்குகளில் முதலீடு செய்யும் போது புதியவர்கள் கவனமாக இருக்க வேண்டும்."
 category: "Stock market"
 cover: "/public/uploads/auto/2026-12-09-auto-understanding-oyo-ipo-what-new-investors-should-know.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify the IPO valuation discussions and media reports regarding Oyo's financial standing."
