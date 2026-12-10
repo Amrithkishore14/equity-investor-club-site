@@ -4,7 +4,7 @@ date: "2026-12-10T11:30:16.794Z"
 summary: "பணவீக்கம் மற்றும் வட்டி விகித உயர்வு காரணமாக வீட்டுக் கடன் வாங்கியவர்களின் மாதத் தவணை (EMI) அதிகரிக்க வாய்ப்புள்ளது."
 category: "Personal finance"
 cover: "/public/uploads/auto/2026-12-10-auto-home-loan-interest-rates-what-borrowers-must-watch.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify typical home loan interest rate ranges in India as reported by major financial publications."
