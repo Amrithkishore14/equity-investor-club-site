@@ -4,7 +4,7 @@ date: "2026-12-11T11:30:16.114Z"
 summary: "அமெரிக்க ஃபெடரல் வட்டி விகித மாற்றங்கள் உலகளாவிய சந்தைகள், பங்கு விலை ஏற்ற இறக்கங்கள் மற்றும் தங்கம் விலையை எவ்வாறு பாதிக்கின்றன என்பதைப் புரிந்து கொள்ளுங்கள்."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-11-auto-how-us-federal-reserve-interest-rate-hikes-impact-markets.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify that the general principles of Federal Reserve interest rate impacts align with standard financial reporting in Mint and The Economic Times."
