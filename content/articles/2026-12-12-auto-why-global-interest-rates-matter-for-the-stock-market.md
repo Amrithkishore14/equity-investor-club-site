@@ -4,7 +4,7 @@ date: "2026-12-12T11:30:14.418Z"
 summary: "வட்டி விகித மாற்றங்கள் மற்றும் அமெரிக்க நிதிப் பற்றாக்குறை உலகளாவிய பங்குச் சந்தைகளை எவ்வாறு பாதிக்கின்றன என்பதைப் புரிந்து கொள்ளுங்கள்."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-12-auto-why-global-interest-rates-matter-for-the-stock-market.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify standard definitions of fiscal deficit and macroeconomic impacts on FPI flows in India."
