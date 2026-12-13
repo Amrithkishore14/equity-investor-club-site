@@ -4,7 +4,7 @@ date: "2026-12-13T11:30:15.799Z"
 summary: "இந்தியாவில் தங்கத்தின் நீண்டகால முதலீட்டு வாய்ப்புகள், பணவீக்கம் மற்றும் நாணய மாற்றங்கள் குறித்து ஆராய்தல்."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-13-auto-gold-investment-outlook-in-india-a-5-year-perspective.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: ""
