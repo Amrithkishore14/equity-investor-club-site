@@ -4,7 +4,7 @@ date: "2026-12-14T11:30:24.054Z"
 summary: "சன் பார்மாவிலிருந்து பிரிந்த SPARC நிறுவனத்தின் பின்னணி மற்றும் ஆராய்ச்சி நிறுவனங்களில் முதலீடு செய்யும் போது ஆரம்பநிலையாளர்கள் கவனிக்க வேண்டியவை."
 category: "Stock market"
 cover: "/public/uploads/auto/2026-12-14-auto-understanding-sun-pharma-advanced-research-company-sparc.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: SPARC was formed through a demerger from Sun Pharmaceutical Industries."
