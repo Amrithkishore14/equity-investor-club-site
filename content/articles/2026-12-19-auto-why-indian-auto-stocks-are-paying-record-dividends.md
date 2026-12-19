@@ -4,7 +4,7 @@ date: "2026-12-19T11:30:18.674Z"
 summary: "இந்திய ஆட்டோமொபைல் நிறுவனங்கள் வலுவான லாபம் மற்றும் தேவை காரணமாக சாதனை அளவிலான டிவிடெண்ட் வழங்கி வருகின்றன."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-19-auto-why-indian-auto-stocks-are-paying-record-dividends.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify that Indian auto stocks have been noted in financial media for higher dividend payouts."
