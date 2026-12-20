@@ -4,7 +4,7 @@ date: "2026-12-20T11:30:16.083Z"
 summary: "Life Insurance Corporation of India (LIC) holds a significant stake in Tata Power, prompting discussions on institutional investments and stock valuation."
 category: "Stock market"
 cover: "/public/uploads/auto/2026-12-20-auto-tata-power-and-lic-what-institutional-investment-means.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: LIC holds a stake in Tata Power."
