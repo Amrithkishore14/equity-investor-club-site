@@ -4,7 +4,7 @@ date: "2026-12-21T11:30:28.099Z"
 summary: "நேரடி பங்கு முதலீடுகளின் லாபத்தை தங்கத்தின் பல ஆண்டு விலை உயர்ச்சியுடன் ஒப்பிடும் போது, உங்கள் முழுமையான முதலீட்டுத் திட்டமிடலையும் கவனிக்க வேண்டும்."
 category: "Personal finance"
 cover: "/public/uploads/auto/2026-12-21-auto-should-you-compare-your-stock-portfolio-returns-with-gold.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: ""
