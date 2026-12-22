@@ -4,7 +4,7 @@ date: "2026-12-22T11:30:16.635Z"
 summary: "விற்பனை மந்தம் மற்றும் போட்டி காரணமாக நைக் நிறுவனத்தின் பங்குகள் 13 ஆண்டு குறைந்த விலையை எட்டியுள்ளன. இதிலிருந்து புதிய முதலீட்டாளர்கள் என்ன கற்றுக்கொள்ள வேண்டும்?"
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-22-auto-nike-hits-13-year-low-what-beginner-investors-should-know.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Nike shares tumbling to a 13-year low."
