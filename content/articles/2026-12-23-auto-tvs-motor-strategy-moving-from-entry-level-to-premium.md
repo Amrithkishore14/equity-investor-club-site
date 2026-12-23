@@ -4,7 +4,7 @@ date: "2026-12-23T11:30:23.656Z"
 summary: "TVS மோட்டார் நிறுவனம் குறைந்த விலைக் கம்யூட்டர் பைக்குகளில் இருந்து பிரீமியம் மற்றும் கூட்டுத் தயாரிப்பு பைக்குகளுக்கு தனது கவனத்தை மாற்றுகிறது."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-23-auto-tvs-motor-strategy-moving-from-entry-level-to-premium.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify TVS Motor's partnership with BMW Motorrad for motorcycle manufacturing."
