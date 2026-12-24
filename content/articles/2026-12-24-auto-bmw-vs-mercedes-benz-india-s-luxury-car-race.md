@@ -4,7 +4,7 @@ date: "2026-12-24T11:30:19.169Z"
 summary: "இந்தியாவின் சொகுசு கார் சந்தையில் மெர்சிடிஸ்-பென்ஸை பின்னுக்குத் தள்ளி BMW முன்னிலை பெற்றுள்ளது."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-24-auto-bmw-vs-mercedes-benz-india-s-luxury-car-race.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify that BMW crossed 20,000 units in annual sales in India as reported by business media."
