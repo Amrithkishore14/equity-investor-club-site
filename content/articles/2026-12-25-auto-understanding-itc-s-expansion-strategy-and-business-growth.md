@@ -4,7 +4,7 @@ date: "2026-12-25T11:30:17.285Z"
 summary: "An educational look at how ITC Limited is growing its diverse portfolio, particularly in foods and cloud kitchens, as reported by major business media."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-25-auto-understanding-itc-s-expansion-strategy-and-business-growth.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify the business segment growth percentages reported by ITC in the latest financial year."
