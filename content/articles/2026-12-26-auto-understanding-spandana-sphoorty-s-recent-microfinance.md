@@ -4,7 +4,7 @@ date: "2026-12-26T11:30:14.540Z"
 summary: "ஸ்பந்தனா ஸ்பூர்த்தி போன்ற மைக்ரோஃபைனான்ஸ் நிறுவனங்கள் எதிர்கொள்ளும் சவால்கள் மற்றும் முதலீட்டாளர்கள் தெரிந்து கொள்ள வேண்டியவை."
 category: "Stock market"
 cover: "/public/uploads/auto/2026-12-26-auto-understanding-spandana-sphoorty-s-recent-microfinance.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify that Spandana Sphoorty is listed on Indian stock exchanges under the symbol SPANDANA."
