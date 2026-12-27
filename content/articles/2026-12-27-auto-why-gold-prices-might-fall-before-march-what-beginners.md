@@ -4,7 +4,7 @@ date: "2026-12-27T11:30:14.652Z"
 summary: "அமெரிக்க வட்டி விகித மாற்றங்களால் தங்கம் விலையில் சரிவு ஏற்படலாம். உலகளாவிய பொருளாதார காரணிகள் தங்கத்தை எவ்வாறு பாதிக்கின்றன என்பதைப் பற்றிப் பார்ப்போம்."
 category: "Market update"
 cover: "/public/uploads/auto/2026-12-27-auto-why-gold-prices-might-fall-before-march-what-beginners.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify how US Federal Reserve rate expectations historically correlate with gold price movements."
