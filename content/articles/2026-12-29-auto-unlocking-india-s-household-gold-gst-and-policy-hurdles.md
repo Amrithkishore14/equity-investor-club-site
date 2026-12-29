@@ -4,7 +4,7 @@ date: "2026-12-29T11:31:26.270Z"
 summary: "India's jewellers and financial leaders are discussing ways to bring idle household gold into circulation. Understanding how tax clarity and exchange policies affect old gold can help you manage physical gold holdings better."
 category: "Personal finance"
 cover: "/public/uploads/auto/2026-12-29-auto-unlocking-india-s-household-gold-gst-and-policy-hurdles.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify jewellery industry representations on GST applicability and input tax credit on old gold exchanges in India."
