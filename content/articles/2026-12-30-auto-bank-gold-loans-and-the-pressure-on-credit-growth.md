@@ -4,7 +4,7 @@ date: "2026-12-30T11:30:20.534Z"
 summary: "Commercial banks in India have disbursed significant amounts in gold loans, raising questions about sustainability and sector regulations."
 category: "Personal finance"
 cover: "/public/uploads/auto/2026-12-30-auto-bank-gold-loans-and-the-pressure-on-credit-growth.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: ""
