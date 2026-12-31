@@ -4,7 +4,7 @@ date: "2026-12-31T11:30:21.446Z"
 summary: "ஜியோ பைனான்சியல் சர்வீசஸ் நிறுவனம், ரிலையன்ஸ் ஜெனரல் இன்சூரன்ஸுடன் இணைந்து பொதுக் காப்பீட்டுத் துறையில் கால்பதிக்க ஒழுங்குமுறை அனுமதி பெற்றுள்ளது."
 category: "Personal finance"
 cover: "/public/uploads/auto/2026-12-31-auto-jio-financial-enters-general-insurance-with-reliance.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Jio Financial Services receiving approval for general insurance partnership with Reliance General Insurance as reported by major financial media."
