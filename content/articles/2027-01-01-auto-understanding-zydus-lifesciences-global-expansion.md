@@ -4,7 +4,7 @@ date: "2027-01-01T11:30:13.679Z"
 summary: "Zydus Lifesciences is commercialising its biosimilar products across several European countries, marking a significant step in its international growth."
 category: "Market update"
 cover: "/public/uploads/auto/2027-01-01-auto-understanding-zydus-lifesciences-global-expansion.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify that Zydus Lifesciences commercialised biosimilars in 21 European countries."
