@@ -4,7 +4,7 @@ date: "2027-01-02T11:30:15.538Z"
 summary: "இந்திய சந்தையில் சிறிய கார்களுக்கான தேவையும், SUV-களுக்கான வளர்ச்சியும் மாருதி சுசூகி நிறுவனத்தின் எதிர்கால உத்தியை எவ்வாறு பாதிக்கிறது என்பதைப் பார்ப்போம்."
 category: "Stock market"
 cover: "/public/uploads/auto/2027-01-02-auto-maruti-suzuki-strategy-small-cars-vs-suvs.jpg"
-draft: true
+draft: false
 hold: false
 auto: true
 note: "Please verify: Verify Maruti Suzuki's current market share leadership in the Indian passenger vehicle segment."
